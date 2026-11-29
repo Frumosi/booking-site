@@ -12,8 +12,7 @@ export function Footer() {
             <LogoMark size={20} /> {siteConfig.name}
           </span>
           <span>
-            {business.address} · {business.phone} · Next.js on Vercel · Postgres on Neon ·{" "}
-            <a href={siteConfig.repoUrl}>Source code</a>
+            {business.address} · {business.phone} · Next.js on Vercel · Postgres on Neon
           </span>
         </div>
       </Container>

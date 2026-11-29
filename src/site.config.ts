@@ -73,7 +73,6 @@ export const siteConfig = {
   // Where new-booking notifications for the owner are emailed.
   ownerEmail: process.env.OWNER_EMAIL ?? "",
   // Shown in the footer.
-  repoUrl: "https://github.com/Frumosi/booking-site",
 
   nav: [
     { label: "Services", href: "/#services" },
