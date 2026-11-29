@@ -6,7 +6,7 @@ An online booking system for a small business. Clients pick a service and a free
 
 The demo business is a fictional barbershop, **Harbor Lane Studio**. Its name, services, prices, opening hours and time zone all live in one file ([`src/site.config.ts`](src/site.config.ts)), so the same code works for a salon, a physio, a tutor or a dog groomer.
 
-**Live site:** _add your Vercel URL here_
+**Live site:** https://booking-site-three.vercel.app
 
 Runs entirely on free tiers: Vercel (hosting and cron), Neon (Postgres) and Resend (email).
 
